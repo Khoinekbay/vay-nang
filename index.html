@@ -1,107 +1,95 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f8f5ed">
-<meta name="description" content="Vảy Nắng dùng hai lớp ngói đất nung thu hồi bên ngoài cửa kính. Xem phim, thử tay quay 3D và đọc báo cáo ý tưởng.">
-<title>Vảy Nắng · Ngói cũ trên ô cửa mới</title>
-<style>
-:root{--paper:#f8f5ed;--ink:#262c26;--sea:#14584f;--rust:#9e4124;--line:#d6d2c5;--quiet:#585d53}
-*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font-family:"Segoe UI",system-ui,sans-serif}
-body,h1,h2,p,figure,dl,dd{margin:0}body{font-size:16px;line-height:1.55}
-main{width:min(1480px,92vw);margin:auto}
-a{color:var(--sea);text-underline-offset:4px}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #d8803c;outline-offset:4px}
-header,footer,.logo,nav,.act,.hero,.section,.playerbar,.brand,.chapters{display:flex;align-items:center}
-header,footer,.playerbar{justify-content:space-between}
-header{min-height:82px;border-bottom:1px solid var(--line);gap:20px}
-.logo{gap:14px;font-size:13px;color:var(--rust);font-weight:750;letter-spacing:2px}
-.logo svg{width:47px;height:35px}
-nav{gap:clamp(12px,2.5vw,40px);font-size:15px;font-weight:600}
-nav a,.playerbar a,.act a{text-decoration:none}
-nav a:hover,.playerbar a:hover{color:var(--rust);text-decoration:underline}
-.hero{gap:4%;align-items:center;padding:clamp(30px,4.1vw,64px) 0 35px;border-bottom:1px solid var(--line)}
-.lead{width:31%}.visual{width:65%;min-width:0}
-.eyebrow,.counter{color:var(--rust);font-size:12px;letter-spacing:1.7px;font-weight:700;text-transform:uppercase}
-h1,h2{font-family:"Times New Roman",serif;font-weight:400}
-h1{font-size:clamp(66px,6.2vw,103px);line-height:1.05;letter-spacing:-.053em;margin:18px 0 24px}
-h1 em{color:var(--rust);font-weight:400}
-h2{font-size:clamp(34px,3.5vw,54px);line-height:1.03;letter-spacing:-.028em;margin:10px 0 22px}
-.lead p,.why p{color:var(--quiet);font-size:clamp(16px,1.28vw,19px)}
-.act{gap:10px;flex-wrap:wrap;margin-top:26px}
-.act a{padding:12px 17px;font-size:15px;font-weight:600;border:1px solid var(--sea);border-radius:6px;display:flex;gap:12px;align-items:center;justify-content:center;min-height:47px}
-.act a:first-child{background:var(--sea);color:white}.act a:hover{background:#21463c;color:#fff}
-.more{display:block;margin-top:16px;font-size:15px;font-weight:550}
-video{width:100%;height:auto;aspect-ratio:16/9;display:block;object-fit:cover;background:#262620;outline-offset:3px;border-radius:8px}
-.playerbar{font-size:13px;gap:10px;color:var(--quiet);padding:12px 0}.playerbar a{color:var(--rust);font-weight:650}
-.chapters{gap:8px;flex-wrap:wrap}.chapters button{padding:9px 11px;border-radius:6px;border:1px solid var(--line);background:#fdfbf5;color:var(--ink);line-height:1.3;font-size:14px;font-weight:550}
-.chapters time{font-size:12px;color:var(--rust);font-weight:650;margin-right:8px;font-variant-numeric:tabular-nums}
-.chapters button:hover,.chapters button[aria-current=true]{background:#e1ebe5;border-color:#91aba0}
-.section{padding:48px 0 44px;gap:5%;border-bottom:1px solid var(--line)}
-.section figure{width:48%;min-width:0}.section img{display:block;width:100%;height:auto;border-radius:7px}
-.why{width:47%}.why p{line-height:1.55}figcaption{margin-top:10px;color:var(--quiet);font-size:14px}
-dl{margin:17px 0 15px}dl div{display:flex;border-bottom:1px solid var(--line);padding:11px 0;justify-content:space-between;gap:16px}dt{font-size:15px;font-weight:500}dd{text-align:right;font-weight:650;color:var(--sea)}
-.note{font-size:14px!important}.note b{color:var(--rust)}
-footer{padding:22px 0 28px;gap:12px;font-size:14px;color:var(--quiet)}
-footer a{font-weight:600}
-@media(max-width:1080px){.hero{gap:3%}.lead{width:36%}.visual{width:61%}h1{font-size:clamp(54px,6.3vw,71px)}.act a{font-size:14px;padding:10px 13px}.act{gap:6px}.section{gap:3%}.why{width:53%}.section figure{width:44%}.eyebrow{font-size:11px;letter-spacing:1.3px}}
-@media(max-width:800px){main{width:min(92%,660px)}header{min-height:64px;gap:8px}.logo{gap:7px;font-size:11px;letter-spacing:.9px}.logo svg{width:35px}nav{font-size:13px;gap:15px}nav a:first-child{display:none}
-.hero{display:grid;grid-template-columns:minmax(0,1fr);padding:22px 0 28px;gap:0}.lead{display:contents}.lead>div:first-child{order:1}.visual{order:2;width:100%;margin:20px 0 0}.act{order:3;margin-top:20px;gap:8px}.act a{flex:1;padding:10px 8px;font-size:14px;gap:7px}.more{order:4;font-size:14px;margin-top:14px}
-h1{font-size:clamp(52px,12vw,74px);margin:8px 0 10px}.lead p,.why p{font-size:16px}
-.playerbar{font-size:12px}.chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
-.chapters button{display:block;text-align:left;padding:11px 10px;font-size:13px}.chapters time{font-size:12px;margin-right:7px}.section{flex-direction:column;align-items:flex-start;padding:25px 0 26px;gap:22px}
-.section figure,.why{width:100%}.why h2{font-size:38px;margin:10px 0 15px}
-dl div{font-size:14px;gap:13px}dt{font-size:14px}
-footer{flex-wrap:wrap;font-size:13px}.counter{font-size:11px}figcaption{font-size:13px}}
-@media(max-width:380px){.playerbar{flex-wrap:wrap;gap:2px}.chapters button{font-size:12px;padding:10px 5px}.act{flex-direction:column;align-items:stretch}.eyebrow{font-size:10px}nav{font-size:12px;gap:10px}dl div{flex-direction:column;gap:3px}dd{text-align:left}.act a{flex:auto}}
-</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vảy Nắng · Một mái ngói, hai lần che nắng</title>
+<meta name="description" content="Từ ngói đất nung thu hồi đến màn che trước cửa kính. Xem phim có thuyết minh, thử cơ cấu ba khung và đối chiếu vệt nắng ở hai góc.">
+<meta name="theme-color" content="#f7f4eb">
+<link rel="icon" href="dau-hieu.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vay-nang.css">
 </head>
 <body>
-<main>
-<header><div class="logo"><svg viewBox="0 0 62 40" aria-hidden="true"><path d="M17 15a14 14 0 0 1 28 0Z" fill="#a4482a"/><path d="M10 20h48l-5 6H5zM5 31h48l-5 6H0z" fill="#282b25"/></svg>GRAC 2026</div>
-<nav aria-label="Nội dung"><a href="#phim">Xem phim</a><a href="tay-quay.html">Tay quay 3D</a><a href="Bao-cao-y-tuong-Vay-Nang.pdf">Báo cáo</a></nav></header>
-<div class="hero">
-<div class="lead"><div><div class="eyebrow">Ý tưởng xanh trong vật liệu</div>
-<h1>Vảy <em>Nắng</em></h1><p>Hai lớp ngói đất nung thu hồi che nắng bên ngoài cửa kính. Xoay tay quay để dịch lớp ngói sau và quan sát vệt sáng trên bàn.</p></div>
-<div class="act"><a href="tay-quay.html">Thử tay quay 3D <span aria-hidden="true">↗</span></a><a href="Bao-cao-y-tuong-Vay-Nang.pdf">Báo cáo PDF <span aria-hidden="true">↗</span></a></div>
-<a class="more" href="trinh-chieu.html">Xem phối cảnh và so sánh nắng 14° với 45°</a>
+<a class="skip" href="#chinh">Đến nội dung chính</a>
+<header class="wrap"><a href="./index.html" class="mark"><img alt="" src="dau-hieu.svg" width="47" height="33">GRAC 2026</a>
+<nav aria-label="Hồ sơ"><a href="#vat-lieu">Vật liệu</a><a href="#co-cau">Cơ cấu</a><a href="#anh-sang">Góc nắng</a><a href="trinh-chieu.html">Trình chiếu ↗</a><a href="Bao-cao-y-tuong-Vay-Nang.pdf">Báo cáo PDF ↗</a></nav></header>
+<main id="chinh">
+<section class="wrap hero" aria-labelledby="ten">
+<div class="lead">
+<span class="tag">Ý tưởng xanh trong vật liệu</span>
+<h1 id="ten">Vảy <em>Nắng</em></h1>
+<p class="slogan">Một mái ngói, hai lần che nắng.</p>
+<p>Những viên ngói còn lành sau khi dỡ mái được xếp thành hai lớp trước cửa kính. Từ trong phòng, một tay quay dịch chuyển cả ba khung sau để thay đổi vệt nắng trên bàn.</p>
+<div class="actions"><a class="primary" href="tay-quay.html">Thử tay quay 3D <span>↗</span></a><a class="under" href="Bao-cao-y-tuong-Vay-Nang.pdf">Đọc báo cáo</a></div>
 </div>
-<div class="visual" id="phim">
-<video id="film" playsinline controls preload="metadata" poster="hien-nha.jpg" width="1920" height="1080" aria-label="Phim Vảy Nắng có thuyết minh bằng chữ"><source src="Vay-Nang-GRAC-2026.mp4" type="video/mp4"><a href="Vay-Nang-GRAC-2026.mp4">Mở video MP4</a></video>
-<div class="playerbar"><span>01:56 &nbsp; / &nbsp; Thuyết minh bằng chữ</span><a href="Vay-Nang-GRAC-2026.mp4" download>Tải video ↓</a></div>
-<div class="chapters" aria-label="Phát từ một đoạn">
-<button data-at="4"><time>00:04</time>Cửa kính</button>
-<button data-at="15"><time>00:15</time>Mặt cắt</button>
-<button data-at="43.5"><time>00:44</time>Tay quay</button>
-<button data-at="75.5"><time>01:16</time>Góc nắng</button>
+<div class="screen">
+<div class="player" id="phim">
+<video id="film" playsinline controls preload="metadata" poster="hien-nha.jpg" width="1920" height="1080" aria-label="Phim Vảy Nắng, có thuyết minh tiếng Việt">
+<source src="Vay-Nang-GRAC-2026.mp4" type="video/mp4">
+<track kind="captions" label="Tiếng Việt" srclang="vi">
+<a href="Vay-Nang-GRAC-2026.mp4">Xem tệp MP4</a></video>
+<button id="start" hidden aria-label="Phát phim có thuyết minh"><span><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path fill="currentColor" d="M13 7L33 20 13 33Z"/></svg></span><b>Phát phim · 01:24</b></button>
 </div>
-</div></div>
-<section class="section" id="cua-kinh">
-<figure><img loading="lazy" width="1344" height="876" src="tach-lop.jpg" alt="Ba khung ngói bên ngoài và ba khoang cửa kính bên trong">
-<figcaption>Hình tách lớp đã giãn khoảng cách để thấy rõ hai hệ khung.</figcaption></figure>
-<div class="why"><div class="counter">Mặt cắt qua ô cửa</div>
-<h2>Ngoài ngói, trong kính</h2>
-<p>Khi đóng, cửa kính trượt giúp hạn chế bụi và mưa tạt. Lớp ngói phía ngoài điều chỉnh nắng. Trong mô hình, lưng khung ngói cách mặt ngoài kính 196 mm.</p>
-<dl><div><dt>Cụm cửa kính</dt><dd>3.000 × 1.890 mm</dd></div>
-<div><dt>Một khung ngói</dt><dd>988 × 1.890 × 126 mm</dd></div>
-<div><dt>Ba khung và hai khe 12 mm</dt><dd>Rộng 2.988 mm</dd></div>
-<div><dt>Độ hạ lớp sau</dt><dd>0 – 98 mm</dd></div></dl>
-<p class="note"><b>Giới hạn của mô hình.</b> Kích thước khung chưa tính phụ kiện. Mẫu tay quay dành cho một ô. Khi ghép ba ô, cần bố trí lại gối đỡ và kiểm tra chỗ thao tác, tải trọng, khóa hãm và chống rơi.</p>
-</div></section>
-<footer><span>Vảy Nắng &nbsp; / &nbsp; Mô phỏng ý tưởng</span><a href="QR-Vay-Nang.png" download>Tải mã QR ↓</a></footer>
+<div class="filmbar"><span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 8h4l6-5v18l-6-5H3zM16 7q5 5 0 10M19 4q8 8 0 16"/></svg>Thuyết minh tiếng Việt</span><a href="Vay-Nang-GRAC-2026.mp4" download>Tải phim ↓</a></div>
+<div class="chapters" role="group" aria-label="Chọn đoạn phim">
+<button data-at="4"><time>00:04</time>Thay ngói</button><button data-at="13"><time>00:13</time>Tay quay</button><button data-at="37"><time>00:37</time>Đường nắng</button><button data-at="63"><time>01:03</time>Đối chứng</button>
+</div>
+</div>
+</section>
+<section id="vat-lieu" class="wrap split">
+<div class="copy">
+<span class="tag">01 &nbsp; / &nbsp; Vật liệu thu hồi</span>
+<h2>Thay một viên,<br>giữ <em>cả khung.</em></h2>
+<p>Gờ có đệm đỡ mép dưới. Hai chốt xoay giữ mép trên, không cần khoan vào ngói. Với lớp ngoài, người bảo trì có thể nhả hai chốt để nhấc riêng viên ở giữa.</p>
+<p class="sub">Mô hình dùng viên 290 × 75 × 12 mm. Cần đo kích thước, độ cong và độ dày của lô ngói thật để chỉnh gờ và chốt.</p>
+<a class="under" href="trinh-chieu.html#thay-ngoi">Xem cách tháo lắp ↗</a></div>
+<figure><img class="photo" id="tilePic" src="thay-ngoi.webp" width="1200" height="800" alt="Viên ngói giữa đã nhấc ra khỏi gờ, hai viên bên cạnh ở nguyên vị trí" loading="lazy">
+<figcaption><div class="switch" role="group" aria-label="Chốt giữ viên ngói"><button data-tile="chot-giu" aria-pressed="false">Giữ ngói</button><button data-tile="thay-ngoi" aria-pressed="true">Nhả chốt</button></div><span>14 hàng × 3 viên × 2 lớp × 3 khung</span></figcaption></figure>
+</section>
+<div class="dark">
+<section class="wrap split reverse" id="co-cau">
+<div class="copy"><span class="tag">02 &nbsp; / &nbsp; Chuyển động đồng bộ</span>
+<h2>Ba khung,<br><em>một tay quay.</em></h2>
+<p>Khi ghép ba khung, tay quay bên hông vướng vào khung bên cạnh. Nhóm chuyển tay quay vào trong phòng, nối ba đoạn trục ngang và dời mỗi vít me vào trong 47 mm để chừa khoảng trống ở hai mối ghép.</p>
+<p class="sub">Trục qua đố cố định rộng 84 mm, không xuyên kính. Sáu vít me nâng hạ 126 viên cùng khung đỡ. Mô hình xét cửa đóng, ba ô cùng độ hạ.</p>
+<a href="tay-quay.html#tay-quay" class="under">Xoay xem đường truyền lực ↗</a>
+</div>
+<figure>
+<img loading="lazy" class="photo" id="drivePic" src="tay-quay.jpg" alt="Tay quay đặt trên đố cố định trong phòng" width="1450" height="816">
+<figcaption><div class="switch" role="group" aria-label="Chi tiết tay quay"><button data-drive="tay-quay" aria-pressed="true">Qua đố</button><button data-drive="truyen-dong">Bánh răng</button><button data-drive="vit-me">Vít me</button><button data-drive="truc-chung">Trục chung</button><button data-drive="ba-khung">Ba khung</button></div></figcaption>
+<p id="mech-note" class="note" aria-live="polite">Trục Ø12 mm đi qua lỗ Ø32 mm trong đố. Hình đã ẩn kính để thấy tay quay.</p>
+</figure>
+</section>
+<section class="wrap checks" aria-label="Kết quả mô hình">
+<div><b>140 <small>mm</small></b><p>Khoảng cách hai tim vít tại mỗi mối ghép.</p></div>
+<div><b>7,76 <small>mm</small></b><p>Khe giữa hai biên khung khi tính cả đầu vít nhô ra.</p></div>
+<div><b>23 <small>vị trí</small></b><p>Chưa thấy giao nhau ở các cặp chi tiết đã kiểm trong mô hình.</p></div>
+<div><b>0–98 <small>mm</small></b><p>Hành trình lớp sau. Giả định một vòng quay dịch 10 mm.</p></div>
+</section>
+</div>
+<section id="anh-sang" class="wrap split">
+<div class="copy">
+<span class="tag">03 &nbsp; / &nbsp; Thí nghiệm trên mô hình</span>
+<h2>Vì sao cần <em>tay quay?</em></h2>
+<p>Ở 45°, đưa lớp sau từ mốc cố định 94 mm về 0 mm mở rộng khe nhìn ngang từ 15,8% lên 37,5%. Cả hai vị trí vẫn che dải nắng ngang trong mặt cắt lý tưởng.</p>
+<div class="lab">
+<div><b>Góc nắng</b><div class="switch" role="group" aria-label="Góc nắng giả định"><button data-angle="14">14°</button><button data-angle="45" aria-pressed="true">45°</button></div></div>
+<div><b>Độ hạ lớp sau</b><div class="switch" role="group" aria-label="Mốc độ hạ"><button data-shift="0">0 mm</button><button data-shift="60">60 mm</button><button data-shift="94" aria-pressed="true">94 mm</button><button data-shift="98">98 mm</button></div></div>
+</div>
+<p id="finding" aria-live="polite">Mốc đối chứng cố định. Chọn 0 mm để nhìn qua khoảng trống giữa hai hàng ngói.</p>
+<a class="under" href="trinh-chieu.html#so-sanh">Đặt tám ảnh cạnh nhau ↗</a>
+</div>
+<figure><img loading="lazy" class="photo" width="1200" height="800" src="n45-94.webp" id="sunPic" alt="Mặt bàn ở góc 45°, lớp sau hạ 94 mm">
+<div class="readout"><div><span>Tia trực tiếp bị chắn</span><b id="blocked">100%</b></div><div><span>Khe nhìn ngang</span><b id="visible">15,8%</b></div></div>
+<p class="note">Tính trên một bước ngói cao 120 mm. Ảnh mô phỏng chỉ xét màn ngói. Khe đứng vẫn có thể lọt sáng. Chưa đo độ rọi hay nhiệt độ.</p></figure>
+</section>
+<section id="thu-nghiem" class="wrap evidence">
+<div><span class="tag">04 &nbsp; / &nbsp; Từ mô hình đến mẫu thử</span>
+<h2>Ngói cũ có bù được<br><em>phần khung mới?</em></h2></div>
+<div><p>Cả hệ dùng 252 viên. Muốn trả lời, cần cân cả ngói lẫn khung và so chi phí với phương án cố định cùng diện tích. Phiếu thử cũng dành chỗ ghi lực quay, số lần kẹt và diện tích vệt nắng qua ba lượt đo.</p>
+<a class="primary" href="phieu-thu.html">Mở phiếu thử và tính vật liệu <span>↗</span></a>
+<p class="note">Đây là đề xuất thiết kế. Liên kết, tải gió, khóa hãm, chống rơi và độ kín của đố chưa được kiểm định.</p></div>
+</section>
 </main>
-<script>
-const film=document.querySelector('#film'),chapters=Array.from(document.querySelectorAll('button[data-at]'));
-for(const button of chapters)button.onclick=()=>{
- const start=Number(button.dataset.at);
- const go=()=>{film.currentTime=start;film.play().catch(()=>{})};
- if(film.readyState)go();else {film.addEventListener('loadedmetadata',go,{once:true});film.load()}
- const r=film.getBoundingClientRect();
- if(r.top<0||r.bottom>innerHeight)film.scrollIntoView({block:'center'});
-};
-film.ontimeupdate=()=>{
- const j=[4,15,43.5,75.5].filter(t=>t<=film.currentTime).length-1;
- chapters.forEach((b,i)=>b.setAttribute('aria-current',String(i===j&&!film.ended&&film.currentTime<110)));
-};
-</script>
+<footer><div class="wrap"><span>Vảy Nắng &nbsp; · &nbsp; GRAC 2026</span><a href="Bao-cao-y-tuong-Vay-Nang.pdf">Báo cáo PDF</a><a href="trinh-chieu.html">Trình chiếu</a><a href="QR-Vay-Nang.png" download>Tải mã QR ↓</a></div></footer>
+<script src="vay-nang.js"></script>
 </body></html>

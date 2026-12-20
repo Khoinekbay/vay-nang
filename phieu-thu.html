@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vảy Nắng · Phiếu đo mẫu và tính vật liệu</title><link rel="icon" href="dau-hieu.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vay-nang.css">
+<style>
+.wrap{width:min(92%,1040px)}header{margin-bottom:34px}.top{display:flex;gap:20px;align-items:center;justify-content:space-between}.top a{color:var(--sea);font-size:15px}
+h1{white-space:normal;font-size:clamp(42px,5vw,66px);margin-bottom:18px}h2{font-size:clamp(28px,3vw,36px);margin:13px 0 10px;letter-spacing:-.025em}
+p{font-size:16px;max-width:78ch}h3{font-size:17px;margin:0 0 12px;color:var(--sea)}
+section{margin:36px auto;padding-top:22px;border-top:1px solid var(--rule)}
+.fields,.outputs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 24px;margin:20px 0 12px}
+label{font-size:14px;display:flex;flex-direction:column;justify-content:space-between;gap:5px;font-weight:550}
+input,textarea{width:100%;min-width:0;height:42px;font:16px/1.3 "Segoe UI",sans-serif;padding:7px 9px;border:1px solid #bbbfb3;border-radius:3px;background:white;color:#173a33}
+input:focus,textarea:focus{outline:2px solid var(--sea)}input:invalid,[aria-invalid=true]{border:2px solid var(--red)}
+textarea{height:88px;resize:vertical}
+.outputs{background:#e4ece5;padding:20px;color:var(--sea);font-size:14px}.outputs output{display:block;font-size:24px;letter-spacing:-.015em;font-weight:650;font-variant-numeric:tabular-nums}
+.small{font-size:14px}.err{color:var(--red);font-weight:600}table{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}td{padding:5px 4px;border-bottom:1px solid var(--rule)}
+th{text-align:left;padding:10px 4px;vertical-align:bottom}th:first-child,td:first-child{width:28%}
+td input{text-align:right}tbody tr:nth-child(3n+1){background:#efeee4}.endbar{display:flex;align-items:center;flex-wrap:wrap;gap:20px;margin:25px 0 42px}#export{cursor:pointer}
+@media(max-width:680px){.fields,.outputs{grid-template-columns:1fr 1fr;gap:12px}.outputs{padding:12px}.outputs output{font-size:20px}td input{padding:5px}th,td{font-size:12px;line-height:1.25}th:first-child,td:first-child{width:29%}.top a{font-size:13px}h1{margin-top:5px}header{margin-bottom:24px}label{font-size:13px}}
+@media(max-width:425px){.fields,.outputs{gap:9px}.top .mark{font-size:11px}td,th{padding-inline:2px}.fields>*{min-width:0}}
+@page{size:A4;margin:13mm}
+@media print{body{background:white;color:black;font-size:10pt}.wrap{width:100%}.top,.endbar,.online,footer{display:none}.fields,.outputs{grid-template-columns:repeat(3,1fr);gap:8px 12px;margin:10px 0}.outputs{border:1px solid #999;padding:9px}.outputs output{font-size:14pt}input,textarea,td input{font-size:10pt;padding:2px 5px;height:24px;border:1px solid #999}textarea{height:64px}h1{font-size:24pt;margin:10px 0}h2{font-size:16pt;margin:8px 0}h3,label,th,td,p,p.small,.outputs{font-size:9pt}section{margin:15px 0;padding:10px 0 0}#do{break-before:page}tr{break-inside:avoid}.tag{font-size:9pt}th,td{padding:3px}.outputs{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="wrap top"><a href="index.html" class="mark"><img src="dau-hieu.svg" width="42" alt="">VẢY NẮNG</a><a href="Bao-cao-y-tuong-Vay-Nang.pdf">Báo cáo PDF ↗</a></header>
+<main class="wrap">
+<span class="tag">GRAC 2026 &nbsp; / &nbsp; Phiếu thực nghiệm</span>
+<h1>Ghi số đo <em>mẫu thật</em></h1>
+<p>Điền số đo của cùng một mẫu và cùng diện tích cửa. Để trống khi chưa đo. Dấu gạch ngang có nghĩa là chưa đủ dữ liệu để tính.</p>
+<p class="online small">Dữ liệu chỉ tồn tại trên trang đang mở. Hãy tải CSV hoặc in trước khi rời trang.</p>
+<form id="sample" autocomplete="off">
+<div class="fields"><label>Mã mẫu và lô ngói<input id="code" maxlength="58"></label><label>Ngày, nơi thử<input id="date" maxlength="58"></label><label>Diện tích phủ bì cửa (m²)<input id="area" type="number" step="any" min=".00001" value="5.67"></label></div>
+<p class="small">Mặc định 3,00 × 1,89 = 5,67 m² theo thiết kế. Đổi diện tích nếu thử một phần cửa.</p>
+<section><span class="tag">01 &nbsp; / &nbsp; Kiểm kê</span>
+<h2>Ngói thu hồi và vật liệu bổ sung</h2>
+<p>Ghi khối lượng khô. Nhóm phần cứng gồm khung, gờ, chốt, ray, đố bổ sung và bộ truyền. Không tính lại bộ cửa có sẵn.</p>
+<div class="fields">
+<label>Ngói nhận về (kg)<input id="lot" type="number" min="0" step="any"></label>
+<label>Ngói thu hồi đã lắp (kg)<input id="tiles" type="number" min="0" step="any"></label>
+<label>Phần cứng và vật liệu khác (kg)<input id="hardware" type="number" min="0" step="any"></label>
+<label>Số viên đã lắp<input id="quantity" type="number" min="1" step="1"></label>
+<label>Ngói thuộc lớp di động (kg)<input id="moving" type="number" min="0" step="any"></label>
+<label>Khung và phụ kiện di động (kg)<input id="carriage" type="number" min="0" step="any"></label>
+</div>
+<p id="error" role="alert" class="err"></p>
+<div class="outputs" aria-live="polite"><div>Tỷ lệ dùng lại trong lô<output id="yield">—</output></div><div>Ngói thu hồi / cả hệ<output id="share">—</output></div><div>Khối lượng / m² cửa<output id="kgm">—</output></div><div>Cả hệ màn<output id="mass">—</output></div><div>Phần di động<output id="carried">—</output></div><div>Trung bình mỗi viên<output id="mean">—</output></div></div>
+<p class="small">Tỷ lệ dùng lại trong lô tính theo khối lượng đã lắp chia khối lượng nhận về. Tỷ lệ theo cả hệ tính trên tổng khối lượng ngói và phần cứng. Hai tỷ lệ này không quy đổi thành giảm phát thải.</p>
+</section>
+<section>
+<span class="tag">02 &nbsp; / &nbsp; So sánh chi phí</span>
+<h2>Màn điều chỉnh và màn cố định</h2>
+<p>Tổng hợp từ hóa đơn hoặc báo giá cùng thời điểm. Ghi số 0 nếu khoản chi thực sự bằng 0. So sánh cùng phạm vi gia công và lắp đặt.</p>
+<div class="fields">
+<label>Thu gom, rửa, phân loại, vận chuyển (đ)<input type="number" id="collect" min="0" step="1"></label>
+<label>Khung, đố, gờ và chốt (đ)<input type="number" id="frames" min="0" step="1"></label>
+<label>Ray, truyền động và bảo vệ (đ)<input type="number" id="drive" min="0" step="1"></label>
+<label>Nhân công và chi phí còn lại (đ)<input type="number" id="work" min="0" step="1"></label>
+<label>Tổng chi màn cố định hai lớp (đ)<input type="number" id="fixed" min="0" step="1"></label>
+<label>Mã báo giá, ngày hoặc nguồn giá<input id="source" maxlength="100"></label>
+</div>
+<div class="outputs"><div>Tổng chi màn điều chỉnh<output id="total">—</output></div><div>Chi phí / m² cửa<output id="unit">—</output></div><div>Chênh / m² so với cố định<output id="diff">—</output></div></div>
+<p class="small">Chênh dương nghĩa là phương án điều chỉnh đắt hơn. Đánh giá riêng chi phí bảo trì, thay ngói và tuổi thọ.</p>
+</section>
+<section id="do"><span class="tag">Vảy Nắng &nbsp; / &nbsp; 03 &nbsp; / &nbsp; Đối chứng</span>
+<h2>Vệt nắng và độ rọi trên bàn</h2>
+<p>Mỗi phiếu dùng một góc chiếu. Giữ nguyên nguồn sáng, góc máy, điểm đo độ rọi và tấm hứng có lưới. Chụp vuông góc, chia số ô có nắng cho tổng số ô, quy về %. Lặp ba lượt, đổi thứ tự các cấu hình.</p>
+<div class="fields"><label>Góc chiếu so với phương ngang (°)<input id="alpha" type="number" min="0" max="90" step="any"></label><label>Vị trí đo và mã thiết bị<input id="device" maxlength="68"></label><label>Mã ảnh và điều kiện sáng<input id="photos" maxlength="84"></label></div>
+<table><thead><tr><th>Cấu hình</th><th>Lượt 1</th><th>Lượt 2</th><th>Lượt 3</th><th>Trung bình</th></tr></thead><tbody id="readings"></tbody></table>
+<p class="small">Số liệu vệt nắng, độ rọi và phần trăm tia bị chặn trong mô phỏng là ba đại lượng khác nhau. Không suy ra mức tiết kiệm điện từ phiếu này.</p>
+</section>
+<section><span class="tag">04 &nbsp; / &nbsp; Vận hành và bảo trì</span>
+<h2>Khi ba khung cùng chịu tải</h2>
+<p>Ghi kết quả thử trên gá thấp có che chắn, giữ dự phòng và giám sát kỹ thuật. Đánh dấu hành trình tại mỗi khung để theo dõi độ lệch. Không treo mẫu trên lối đi hoặc chỗ ngồi.</p>
+<div class="fields">
+<label>Số chu kỳ nâng và hạ<input id="cycles" type="number" min="1" step="1"></label><label>Số chu kỳ có kẹt<input id="jams" type="number" min="0" step="1"></label>
+<label>Lực tiếp tuyến lớn nhất ở tay (N)<input id="force" type="number" min="0" step="any"></label><label>Độ lệch lớn nhất giữa ba ô (mm)<input id="skew" type="number" min="0" step="any"></label><label>Thời gian thay viên giữa (giây)<input id="swap" type="number" min="0" step="any"></label>
+<label>Số viên bên cạnh phải tháo<input id="adjacent" type="number" min="0" step="1"></label>
+</div>
+<label>Quan sát, lỗi, mã bằng chứng và điều cần sửa<textarea id="comments" maxlength="1000"></textarea></label>
+</section>
+</form>
+<div class="endbar"><button class="primary" id="export">Tải CSV ↓</button><button class="under" id="print">In hoặc lưu PDF</button><a class="under" href="index.html">Trở về trang chính</a></div>
+</main>
+<script src="phieu-thu.js"></script>
+</body></html>
