@@ -1,95 +1,254 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vảy Nắng · Một mái ngói, hai lần che nắng</title>
-<meta name="description" content="Từ ngói đất nung thu hồi đến màn che trước cửa kính. Xem phim có thuyết minh, thử cơ cấu ba khung và đối chiếu vệt nắng ở hai góc.">
-<meta name="theme-color" content="#f7f4eb">
-<link rel="icon" href="dau-hieu.svg" type="image/svg+xml">
-<link rel="stylesheet" href="vay-nang.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vảy Nắng · Tấm chắn nắng từ năm viên ngói cũ</title>
+<meta name="description" content="Xoay nửa vòng, nâng hai viên ngói sau lên 26 mm. Thử nắng chính diện và nắng xiên trên mô hình Vảy Nắng của Nhóm 2 tại GAC2026.">
+<meta name="theme-color" content="#e8dfd1">
+<link rel="canonical" href="https://khoinekbay.github.io/vay-nang/">
+<meta property="og:title" content="Vảy Nắng · Năm viên ngói cũ, một tấm chắn nắng">
+<meta property="og:description" content="Xem phim 41 giây và thử thay đổi vệt nắng bằng một nửa vòng quay. GAC2026 · Nhóm 2">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://khoinekbay.github.io/vay-nang/">
+<meta property="og:image" content="https://khoinekbay.github.io/vay-nang/nang26/vay-nang.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hình dựng tấm chắn Vảy Nắng với ngói đất nung và khung gỗ trong bóng nắng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="nang26/dau-hieu.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="nang26/bieu-tuong.png">
+<link rel="preload" href="nang26/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="nang26/fraunces-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="nang26/main.css">
+<script src="nang26/sun.js" defer></script>
+<script src="nang26/main.js" defer></script>
 </head>
-<body>
+<body id="dau">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-qr" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zm7 0v3m-7 4h3m2 0h2v-2"/><path d="M6 6h1v1H6zm11 0h1v1h-1zM6 17h1v1H6z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 2v19m-7-7 7 7 7-7"/></symbol>
+<symbol id="i-swift" viewBox="0 0 24 24"><path d="M4 20 20 4M6 4h14v14"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M2 12h20M14 4l8 8-8 8"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="M22 12H2M10 4l-8 8 8 8"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2.4M12 20.6V23M1 12h2.4m17.2 0H23M4 4l1.9 1.9M18.1 18.1 20 20M4 20l1.9-1.9M18.1 5.9 20 4"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M6.8 4v16l13-8Z" fill="currentColor" stroke="currentColor" stroke-width="1.2"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M7 10H4v12h16V10h-3"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 4v6h6m-6 0a8.4 8.4 0 1 1 0 5"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M2 12h20m-5-5 5 5-5 5M7 7l-5 5 5 5"/></symbol>
+</defs></svg>
 <a class="skip" href="#chinh">Đến nội dung chính</a>
-<header class="wrap"><a href="./index.html" class="mark"><img alt="" src="dau-hieu.svg" width="47" height="33">GRAC 2026</a>
-<nav aria-label="Hồ sơ"><a href="#vat-lieu">Vật liệu</a><a href="#co-cau">Cơ cấu</a><a href="#anh-sang">Góc nắng</a><a href="trinh-chieu.html">Trình chiếu ↗</a><a href="Bao-cao-y-tuong-Vay-Nang.pdf">Báo cáo PDF ↗</a></nav></header>
+<header class="mast">
+  <a href="#dau" class="wordmark" aria-label="Vảy Nắng, đầu trang"><img src="nang26/dau-hieu.svg" width="50" height="42" alt="">Vảy Nắng</a>
+  <nav id="links" aria-label="Điều hướng chính">
+    <a href="#thu-nang">Thử nắng</a><a href="#cau-tao">Cấu tạo</a><a href="#khe-sang">So sánh</a><a href="#tai-lieu">Tài liệu</a>
+  </nav>
+  <div class="head-actions">
+    <a class="qrlink" href="nang26/qr.png" data-dialog="qr" aria-haspopup="dialog"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-qr"/></svg> Mã QR</a>
+    <button class="menu" aria-label="Mở trình đơn" aria-controls="links" aria-expanded="false"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-menu"/></svg><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+  </div>
+</header>
 <main id="chinh">
-<section class="wrap hero" aria-labelledby="ten">
-<div class="lead">
-<span class="tag">Ý tưởng xanh trong vật liệu</span>
-<h1 id="ten">Vảy <em>Nắng</em></h1>
-<p class="slogan">Một mái ngói, hai lần che nắng.</p>
-<p>Những viên ngói còn lành sau khi dỡ mái được xếp thành hai lớp trước cửa kính. Từ trong phòng, một tay quay dịch chuyển cả ba khung sau để thay đổi vệt nắng trên bàn.</p>
-<div class="actions"><a class="primary" href="tay-quay.html">Thử tay quay 3D <span>↗</span></a><a class="under" href="Bao-cao-y-tuong-Vay-Nang.pdf">Đọc báo cáo</a></div>
-</div>
-<div class="screen">
-<div class="player" id="phim">
-<video id="film" playsinline controls preload="metadata" poster="hien-nha.jpg" width="1920" height="1080" aria-label="Phim Vảy Nắng, có thuyết minh tiếng Việt">
-<source src="Vay-Nang-GRAC-2026.mp4" type="video/mp4">
-<track kind="captions" label="Tiếng Việt" srclang="vi">
-<a href="Vay-Nang-GRAC-2026.mp4">Xem tệp MP4</a></video>
-<button id="start" hidden aria-label="Phát phim có thuyết minh"><span><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path fill="currentColor" d="M13 7L33 20 13 33Z"/></svg></span><b>Phát phim · 01:24</b></button>
-</div>
-<div class="filmbar"><span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 8h4l6-5v18l-6-5H3zM16 7q5 5 0 10M19 4q8 8 0 16"/></svg>Thuyết minh tiếng Việt</span><a href="Vay-Nang-GRAC-2026.mp4" download>Tải phim ↓</a></div>
-<div class="chapters" role="group" aria-label="Chọn đoạn phim">
-<button data-at="4"><time>00:04</time>Thay ngói</button><button data-at="13"><time>00:13</time>Tay quay</button><button data-at="37"><time>00:37</time>Đường nắng</button><button data-at="63"><time>01:03</time>Đối chứng</button>
-</div>
-</div>
+<section class="hero" aria-labelledby="title">
+ <div class="stage" id="views" aria-label="Hình dựng 3D của Vảy Nắng" role="group" aria-roledescription="bộ ảnh">
+  <picture class="view current">
+   <source media="(max-width: 759px)" srcset="nang26/front-m-640.webp 640w, nang26/front-m-1056.webp 1056w" sizes="100vw">
+   <img src="nang26/front-d-1360.webp" srcset="nang26/front-d-1360.webp 1360w, nang26/front-d-2040.webp 2040w, nang26/front-d-2400.webp 2400w" sizes="100vw" fetchpriority="high" alt="Mặt trước mô hình tấm chắn, ba viên ngói đỏ kẹp giữa các nẹp xanh trong khung gỗ." width="2400" height="1392">
+  </picture>
+ </div>
+ <div class="intro">
+  <p class="signature">GAC2026 <span></span> Nhóm 2</p>
+  <h1 id="title">Vảy Nắng</h1>
+  <p class="lead">Năm viên ngói cũ thành tấm chắn nắng. Xoay nửa vòng, hai viên sau nâng lên 26&nbsp;mm.</p>
+  <div class="actions">
+    <a href="#thu-nang" class="button primary"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sun"/></svg>Thử góc nắng</a>
+    <a class="film" href="nang26/vay-nang.mp4" data-dialog="phim" aria-haspopup="dialog"><span><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-play"/></svg></span>Xem phim <small>0:41</small></a>
+  </div>
+ </div>
+ <div class="hero-bottom">
+  <a class="scroll" href="#thu-nang"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-down"/></svg>Cuộn để khám phá</a>
+  <div class="switch" role="group" aria-label="Đổi góc nhìn">
+   <div class="photo-label" aria-live="polite" aria-atomic="true"><span id="num">01</span><span class="bar"><i></i></span>03 <b id="caption">Mặt trước</b></div>
+   <button aria-label="Ảnh trước" aria-controls="views" id="prev"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-prev"/></svg></button>
+   <button aria-label="Ảnh tiếp theo" aria-controls="views" id="next"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-next"/></svg></button>
+  </div>
+ </div>
 </section>
-<section id="vat-lieu" class="wrap split">
-<div class="copy">
-<span class="tag">01 &nbsp; / &nbsp; Vật liệu thu hồi</span>
-<h2>Thay một viên,<br>giữ <em>cả khung.</em></h2>
-<p>Gờ có đệm đỡ mép dưới. Hai chốt xoay giữ mép trên, không cần khoan vào ngói. Với lớp ngoài, người bảo trì có thể nhả hai chốt để nhấc riêng viên ở giữa.</p>
-<p class="sub">Mô hình dùng viên 290 × 75 × 12 mm. Cần đo kích thước, độ cong và độ dày của lô ngói thật để chỉnh gờ và chốt.</p>
-<a class="under" href="trinh-chieu.html#thay-ngoi">Xem cách tháo lắp ↗</a></div>
-<figure><img class="photo" id="tilePic" src="thay-ngoi.webp" width="1200" height="800" alt="Viên ngói giữa đã nhấc ra khỏi gờ, hai viên bên cạnh ở nguyên vị trí" loading="lazy">
-<figcaption><div class="switch" role="group" aria-label="Chốt giữ viên ngói"><button data-tile="chot-giu" aria-pressed="false">Giữ ngói</button><button data-tile="thay-ngoi" aria-pressed="true">Nhả chốt</button></div><span>14 hàng × 3 viên × 2 lớp × 3 khung</span></figcaption></figure>
+<section id="thu-nang" class="lab pad" aria-labelledby="lab-title">
+ <div class="inner">
+ <div class="section-head">
+  <div><p class="eyebrow">Mô phỏng hình học</p><h2 id="lab-title">Thử góc nắng</h2></div>
+  <p>Kéo thanh góc quay để xem vệt nắng thay đổi. Ban đầu, nắng chiếu chính diện ở góc cao 14°.</p>
+ </div>
+ <noscript><p>Hãy bật JavaScript để điều chỉnh mô phỏng. <a href="nang26/poster.pdf">Xem hai vị trí trên poster</a>.</p></noscript>
+ <div class="sim">
+  <div class="experiment">
+   <div class="views-select" role="group" aria-label="Chọn sơ đồ">
+    <button data-pane="0" aria-pressed="true">Mặt cắt</button><button data-pane="1" aria-pressed="false">Tay quay</button><button data-pane="2" aria-pressed="false">Vùng sáng</button>
+   </div>
+   <figure class="drawing">
+    <svg id="diagram" viewBox="0 0 880 436" role="img" aria-label="Mặt cắt tại tâm, cam nâng và bản đồ vùng lọt nắng">
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e9dfcc" stroke-width=".8"/></pattern>
+<clipPath id="field"><rect x="19" y="68" width="456" height="304" rx="3"/></clipPath>
+<clipPath id="ap"><rect x="-106" y="0" width="212" height="570"/></clipPath>
+<marker id="arrow" orient="auto-start-reverse" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5"><path d="M0 0L10 5L0 10Z" fill="#9c4727"/></marker>
+</defs>
+<path class="divide" d="M490 21V416 M696 21V416" stroke="#d0cbb9"/>
+<g id="pane0"><text x="24" y="35" class="name">MẶT CẮT MỘT KHE</text><text id="delta" x="466" y="35" class="dim" text-anchor="end"></text>
+<g clip-path="url(#field)">
+<rect x="19" y="68" width="456" height="304" fill="url(#grid)"/>
+<g id="rays" stroke-linecap="round"></g>
+<path d="M135 49h30v93h-30z M135 254.5h30v160h-30z" fill="#b55330" stroke="#90391f"/>
+<g id="rear"><rect x="335" y="254.5" width="30" height="400" fill="#116052" stroke="#104439"/></g>
+<path d="M127 142h-12M127 254h-12M118 145V251" stroke="#8f4628" stroke-width="1.4" fill="none"/>
+<path d="M135 89V80H335V89" fill="none" stroke="#4c6459" stroke-width="1.3"/>
+<rect x="203" y="69" width="64" height="23" fill="#faf3e5"/><text x="235" y="86" class="tiny" text-anchor="middle">80 mm</text>
+<g id="measure"><line x1="388" x2="388" y1="142" y2="254" stroke="#9c4727" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/><text x="402" y="205" class="dim">45</text></g>
+</g>
+<text x="23" y="406" class="tiny">Mặt cắt giữa khe · Ngói dày 12 mm</text>
+</g><g id="pane1"><text x="593" y="35" text-anchor="middle" class="name">CAM NÂNG</text>
+<g transform="translate(593 249)">
+<circle r="82.5" fill="none" stroke="#a1ad9b" stroke-dasharray="3 4"/>
+<g id="follower"><path d="M-58 -45V-115M58 -45V-115" stroke="#8e643f" stroke-width="17"/><path d="M-79 -64H79V-43.5H-79Z" fill="#bc8859"/><path d="M-60 -44H60" stroke="#153b32" stroke-width="2"/></g>
+<g id="cam"><circle r="63" cy="19.5" fill="#e8ad51" stroke="#905629" stroke-width="1.5"/><path d="M0 0V19.5" stroke="#87532d" stroke-width="2"/>
+<circle cy="19.5" r="3.4" fill="#9d3816"/><path d="M0 8V75" stroke="#194940" stroke-width="3.3" opacity=".7"/>
+<g id="knob"><circle cy="75" r="12" fill="#124a3e" stroke="white" stroke-width="2"/><circle cy="75" r="29" fill="transparent"/></g></g>
+<circle r="7.6" fill="#23443c" stroke="#faf3e5" stroke-width="2"/>
+</g>
+<text x="593" y="80" text-anchor="middle" id="liftSvg" class="dim">0 mm</text><text x="593" y="365" class="tiny" text-anchor="middle">Lệch tâm 13 mm</text><text x="593" y="405" class="tiny" text-anchor="middle">Kéo núm xanh</text>
+</g><g id="pane2"><text x="786" y="35" class="name" text-anchor="middle">VÙNG LỌT NẮNG</text>
+<g transform="translate(786 354) scale(.495 -.495)"><g clip-path="url(#ap)" id="panel"></g><rect x="-106" y="0" width="212" height="570" stroke="#103c33" stroke-width="3" fill="none"/></g>
+<text x="786" y="383" class="tiny" text-anchor="middle">212 × 570 mm</text><text x="786" y="405" class="tiny" text-anchor="middle">Mặt chiếu trước</text>
+</g></svg>
+    <figcaption><span style="--dot:#b55330">Ngói trước</span><span style="--dot:#116052">Ngói sau</span><span style="--dot:#dd8c25">Tia nắng</span><span style="--dot:#ffdb71">Vùng lọt nắng</span></figcaption>
+   </figure>
+   <dl class="metrics">
+    <div><dt>Độ nâng</dt><dd id="lift">0,0 mm</dd></div>
+    <div><dt>Khe nhìn ngang</dt><dd id="gap">45,0 mm</dd></div>
+    <div><dt>Vệt nắng giữa khe</dt><dd id="beam">22,06 mm</dd></div>
+    <div><dt>Diện tích lọt nắng</dt><dd id="area"></dd></div>
+   </dl>
+  </div>
+  <div class="controls">
+   <div class="control"><div><label for="theta">Góc tay quay</label><output for="theta" id="tv">0°</output></div><input type="range" id="theta" min="0" max="180" value="0" step="1"></div>
+   <div class="sim-buttons"><button id="move">Nâng lên</button><button id="reset"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-reset"/></svg>Đặt lại</button></div>
+   <div class="control"><div><label for="alpha">Độ cao mặt trời</label><output for="alpha" id="av">14°</output></div><input type="range" id="alpha" min="0" max="45" value="14" step="0.5"></div>
+   <div class="control"><div><label for="beta">Góc lệch ngang</label><output for="beta" id="bv">0°</output></div><input type="range" id="beta" min="-60" max="60" value="0" step="1"></div>
+   <div role="group" class="presets" aria-label="Vị trí đặt sẵn">
+    <button data-p="0" id="low">Mốc thấp</button><button data-p="1" id="middle">Mốc giữa</button><button data-p="2" id="high">Mốc cao</button>
+    <button data-p="3" id="side">Nắng xiên 30°</button><button data-p="4" id="flat">Nhìn ngang</button>
+   </div>
+  </div>
+ </div>
+ <div class="result"><p id="hint" role="status"></p><button id="copy"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-share"/></svg><span id="copyText">Sao chép kết quả</span></button></div>
+ <p id="result" hidden></p>
+ <details class="limits"><summary>Cách tính và giới hạn của mô hình <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+  <div>
+   <p>Cam lệch tâm 13 mm. Với góc quay θ, độ nâng h = 13 × (1 − cos θ). Khe nhìn ngang còn 45 − h mm. Khi nắng chiếu chính diện ở độ cao α, vệt giữa khe rộng max(0, 45 − h − 92 × tan α) mm. Khoảng 92 mm gồm 80 mm giữa hai mặt đón nắng và 12 mm bề dày ngói.</p>
+   <p>Góc lệch ngang đo từ đường vuông góc với mặt đứng. Bản đồ vùng sáng chiếu năm viên ngói phẳng lên ô 212 × 570 mm. Màu vàng cho thấy những chỗ tia sáng còn đi qua, kể cả ở mép khi nắng xiên.</p>
+   <p>Mô phỏng chỉ xét tia song song và năm viên ngói. Nẹp, vách, tấm chắn trong suốt, tán xạ, phản xạ và truyền nhiệt chưa được tính. Các vị trí trung gian minh họa chuyển động. Thiết kế chỉ khóa tại hai đầu hành trình. Cần đo trên mẫu thật để đánh giá độ rọi và nhiệt.</p>
+  </div>
+ </details>
+ </div>
 </section>
-<div class="dark">
-<section class="wrap split reverse" id="co-cau">
-<div class="copy"><span class="tag">02 &nbsp; / &nbsp; Chuyển động đồng bộ</span>
-<h2>Ba khung,<br><em>một tay quay.</em></h2>
-<p>Khi ghép ba khung, tay quay bên hông vướng vào khung bên cạnh. Nhóm chuyển tay quay vào trong phòng, nối ba đoạn trục ngang và dời mỗi vít me vào trong 47 mm để chừa khoảng trống ở hai mối ghép.</p>
-<p class="sub">Trục qua đố cố định rộng 84 mm, không xuyên kính. Sáu vít me nâng hạ 126 viên cùng khung đỡ. Mô hình xét cửa đóng, ba ô cùng độ hạ.</p>
-<a href="tay-quay.html#tay-quay" class="under">Xoay xem đường truyền lực ↗</a>
-</div>
-<figure>
-<img loading="lazy" class="photo" id="drivePic" src="tay-quay.jpg" alt="Tay quay đặt trên đố cố định trong phòng" width="1450" height="816">
-<figcaption><div class="switch" role="group" aria-label="Chi tiết tay quay"><button data-drive="tay-quay" aria-pressed="true">Qua đố</button><button data-drive="truyen-dong">Bánh răng</button><button data-drive="vit-me">Vít me</button><button data-drive="truc-chung">Trục chung</button><button data-drive="ba-khung">Ba khung</button></div></figcaption>
-<p id="mech-note" class="note" aria-live="polite">Trục Ø12 mm đi qua lỗ Ø32 mm trong đố. Hình đã ẩn kính để thấy tay quay.</p>
-</figure>
+<section id="cau-tao" class="materials pad" aria-labelledby="mat-title">
+ <div class="inner build">
+  <div class="description">
+   <p class="eyebrow">Cấu tạo</p>
+   <h2 id="mat-title">Từ mái ngói <br>đến ô cửa</h2>
+   <div class="rows">
+   <details class="part" data-shot="tile" open>
+    <summary>Giữ nguyên từng viên<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+    <p>Năm viên ngói đất nung còn lành sau khi tháo mái có thể dùng cho một tấm chắn. Nẹp gỗ và đệm cao su ôm hai mép, không cần khoan hay dán lên ngói. Nếu một viên hỏng, chỉ cần tháo nẹp của ô đó.</p>
+    <figure class="inside"><img loading="lazy" src="nang26/tile.webp" alt="Một viên ngói giữa được nhấc ra phía trước cùng cặp nẹp."><figcaption>Ngói dự kiến 270 × 160 × 12 mm</figcaption></figure>
+   </details>
+   <details class="part" data-shot="layers" >
+    <summary>Xếp thành hai lớp<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+    <p>Ba viên phía trước đứng yên. Hai viên sau cùng nằm trên một khung có thể nâng hạ, mỗi viên che một phần khe giữa hai viên trước. Hai mặt đón nắng cách nhau 80 mm.</p>
+    <figure class="inside"><img loading="lazy" src="nang26/layers.webp" alt="Ba viên ngói trước tách khỏi khung trượt có hai viên ngói sau."><figcaption>Ba viên cố định và hai viên di động</figcaption></figure>
+   </details>
+   <details class="part" data-shot="cam" >
+    <summary>Nâng bằng nửa vòng quay<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+    <p>Trục quay cách tâm đĩa cam 13 mm. Khi xoay từ điểm thấp nhất đến điểm cao nhất, cam đẩy cả khung sau lên đúng hai lần khoảng lệch tâm.</p>
+    <figure class="inside"><img loading="lazy" src="nang26/cam.webp" alt="Đĩa cam vàng lệch tâm nằm dưới thanh ngang đỡ khung sau."><figcaption>Hành trình 26 mm sau khi quay 180°</figcaption></figure>
+   </details>
+   <details class="part" data-shot="lock" >
+    <summary>Giữ khung ở hai mốc<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+    <p>Hai chốt đỡ ở hông và hai vít khóa phía sau giữ khung tại vị trí đã chọn. Khả năng chịu tải của chốt và độ ổn định của khung cần được kiểm tra trên mẫu thật.</p>
+    <figure class="inside"><img loading="lazy" src="nang26/lock.webp" alt="Mặt cắt vị trí chốt đỡ bên hông khung và đĩa cam."><figcaption>Khung dự kiến khóa ở 0 mm và 26 mm</figcaption></figure>
+   </details>
+   </div>
+  </div>
+  <figure class="illustration"><img id="shot" loading="lazy" src="nang26/tile.webp" alt="Một viên ngói giữa được nhấc ra phía trước cùng cặp nẹp."><figcaption id="shot-note">Ngói dự kiến 270 × 160 × 12 mm</figcaption></figure>
+ </div>
 </section>
-<section class="wrap checks" aria-label="Kết quả mô hình">
-<div><b>140 <small>mm</small></b><p>Khoảng cách hai tim vít tại mỗi mối ghép.</p></div>
-<div><b>7,76 <small>mm</small></b><p>Khe giữa hai biên khung khi tính cả đầu vít nhô ra.</p></div>
-<div><b>23 <small>vị trí</small></b><p>Chưa thấy giao nhau ở các cặp chi tiết đã kiểm trong mô hình.</p></div>
-<div><b>0–98 <small>mm</small></b><p>Hành trình lớp sau. Giả định một vòng quay dịch 10 mm.</p></div>
+<section id="khe-sang" class="compare pad" aria-labelledby="compare-title">
+ <div class="inner compare-grid">
+  <div>
+   <p class="eyebrow">So sánh hai vị trí</p>
+   <h2 id="compare-title">Khe sáng hẹp đi bao nhiêu?</h2>
+   <p>Khi khung sau nâng hết hành trình, khe nhìn ngang giảm từ <b>45 xuống 19 mm</b>. Kéo vạch trắng trên hình để so sánh hai vị trí.</p>
+   <p>Với nắng cao 14° chiếu chính diện, vệt nắng trực tiếp giữa mỗi khe giảm từ 22,06 mm về 0 mm trong mô phỏng. Nếu nắng lệch ngang 30°, tia sáng vẫn có thể lọt ở mép.</p>
+   <a class="text-link" href="#thu-nang" id="oblique">Thử nắng xiên 30°<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-swift"/></svg></a>
+  </div>
+  <div class="reveal" style="--split:50%">
+   <img loading="lazy" src="nang26/closed.webp" width="800" height="978" alt="Khung sau ở mốc cao, khe nhìn ngang rộng 19 mm.">
+   <img loading="lazy" class="before" src="nang26/open.webp" width="800" height="978" alt="Khung ở mốc thấp, khe nhìn ngang rộng 45 mm.">
+   <span class="tag l">45 mm</span><span class="tag r">19 mm</span>
+   <div class="handle" aria-hidden="true"><span><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-swap"/></svg></span></div>
+   <input type="range" min="0" max="100" value="50" id="split" aria-label="Tỷ lệ hình mốc thấp bên trái so với hình mốc cao bên phải">
+  </div>
+ </div>
 </section>
-</div>
-<section id="anh-sang" class="wrap split">
-<div class="copy">
-<span class="tag">03 &nbsp; / &nbsp; Thí nghiệm trên mô hình</span>
-<h2>Vì sao cần <em>tay quay?</em></h2>
-<p>Ở 45°, đưa lớp sau từ mốc cố định 94 mm về 0 mm mở rộng khe nhìn ngang từ 15,8% lên 37,5%. Cả hai vị trí vẫn che dải nắng ngang trong mặt cắt lý tưởng.</p>
-<div class="lab">
-<div><b>Góc nắng</b><div class="switch" role="group" aria-label="Góc nắng giả định"><button data-angle="14">14°</button><button data-angle="45" aria-pressed="true">45°</button></div></div>
-<div><b>Độ hạ lớp sau</b><div class="switch" role="group" aria-label="Mốc độ hạ"><button data-shift="0">0 mm</button><button data-shift="60">60 mm</button><button data-shift="94" aria-pressed="true">94 mm</button><button data-shift="98">98 mm</button></div></div>
-</div>
-<p id="finding" aria-live="polite">Mốc đối chứng cố định. Chọn 0 mm để nhìn qua khoảng trống giữa hai hàng ngói.</p>
-<a class="under" href="trinh-chieu.html#so-sanh">Đặt tám ảnh cạnh nhau ↗</a>
-</div>
-<figure><img loading="lazy" class="photo" width="1200" height="800" src="n45-94.webp" id="sunPic" alt="Mặt bàn ở góc 45°, lớp sau hạ 94 mm">
-<div class="readout"><div><span>Tia trực tiếp bị chắn</span><b id="blocked">100%</b></div><div><span>Khe nhìn ngang</span><b id="visible">15,8%</b></div></div>
-<p class="note">Tính trên một bước ngói cao 120 mm. Ảnh mô phỏng chỉ xét màn ngói. Khe đứng vẫn có thể lọt sáng. Chưa đo độ rọi hay nhiệt độ.</p></figure>
-</section>
-<section id="thu-nghiem" class="wrap evidence">
-<div><span class="tag">04 &nbsp; / &nbsp; Từ mô hình đến mẫu thử</span>
-<h2>Ngói cũ có bù được<br><em>phần khung mới?</em></h2></div>
-<div><p>Cả hệ dùng 252 viên. Muốn trả lời, cần cân cả ngói lẫn khung và so chi phí với phương án cố định cùng diện tích. Phiếu thử cũng dành chỗ ghi lực quay, số lần kẹt và diện tích vệt nắng qua ba lượt đo.</p>
-<a class="primary" href="phieu-thu.html">Mở phiếu thử và tính vật liệu <span>↗</span></a>
-<p class="note">Đây là đề xuất thiết kế. Liên kết, tải gió, khóa hãm, chống rơi và độ kín của đố chưa được kiểm định.</p></div>
+<section id="tai-lieu" class="resources pad" aria-labelledby="docs-title">
+ <div class="inner docs">
+  <div>
+   <p class="eyebrow">GAC2026 · HUTECH · Nhóm 2</p>
+   <h2 id="docs-title">Xem gần hơn</h2>
+   <p>Vảy Nắng là thiết kế mẫu thử trên bàn, kích thước 460 × 360 × 796 mm. Hình ảnh và phim là bản dựng 3D. Cần thử tải, liên kết neo, gió và chống rơi trước khi đưa vào công trình.</p>
+  </div>
+  <div class="files">
+   <a href="nang26/poster.pdf" target="_blank" rel="noopener"><span>Poster dự án<small>PDF · 80 × 180 cm · 802 KB</small></span><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-swift"/></svg></a>
+   <a href="nang26/vay-nang.mp4" data-dialog="phim" aria-haspopup="dialog"><span>Phim mô phỏng<small>Full HD · 41 giây · 10,1 MB</small></span><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-play"/></svg></a>
+   <a href="nang26/qr.png" data-dialog="qr" aria-haspopup="dialog"><span>Chia sẻ Vảy Nắng<small>Mã QR và đường dẫn</small></span><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-qr"/></svg></a>
+  </div>
+ </div>
 </section>
 </main>
-<footer><div class="wrap"><span>Vảy Nắng &nbsp; · &nbsp; GRAC 2026</span><a href="Bao-cao-y-tuong-Vay-Nang.pdf">Báo cáo PDF</a><a href="trinh-chieu.html">Trình chiếu</a><a href="QR-Vay-Nang.png" download>Tải mã QR ↓</a></div></footer>
-<script src="vay-nang.js"></script>
-</body></html>
+<footer><div class="inner"><a href="#dau" class="wordmark" aria-label="Vảy Nắng, đầu trang"><img src="nang26/dau-hieu.svg" width="50" height="42" alt="">Vảy Nắng</a> <a href="ba-khung.html">Bản lưu phương án ba khung</a> <a href="#dau">Về đầu trang<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-down"/></svg></a></div></footer>
+<dialog id="phim" aria-labelledby="video-title">
+ <div class="dialog-top"><h2 id="video-title">Vảy Nắng trong 41 giây</h2><button data-close aria-label="Đóng phim" autofocus><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+ <video playsinline controls preload="none" data-poster="nang26/phim.jpg" aria-label="Phim mô phỏng cơ cấu Vảy Nắng, có chữ tiếng Việt" aria-describedby="about-video" src="nang26/vay-nang.mp4"></video>
+ <section id="frames" hidden aria-label="Mười cảnh trong phim">
+  <img width="1280" height="720" alt="" id="frame">
+  <div>
+   <button id="frame-prev" aria-label="Cảnh trước"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-prev"/></svg></button>
+   <div aria-live="polite" aria-atomic="true"><small id="frameNo"></small><p id="frameText"></p></div>
+   <button id="frame-next" aria-label="Cảnh tiếp theo"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-next"/></svg></button>
+  </div>
+ </section>
+ <div class="video-foot">
+  <button class="text-link" id="fallback">Xem từng cảnh</button>
+  <a class="text-link" href="nang26/vay-nang.mp4">Mở MP4 <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-swift"/></svg></a>
+ </div>
+ <p id="about-video" role="status">Phim không lời, có chữ tiếng Việt.</p>
+ <details class="transcript"><summary>Đọc nội dung phim <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+  <p>Năm viên ngói cũ chia thành hai lớp cách nhau 80 mm. Ba viên trước cố định, hai viên sau nâng hạ cùng nhau. Một người giữ tay quay trong khi người thứ hai mở khóa và rút chốt ở mốc thấp. Cam lệch tâm 13 mm quay nửa vòng, nâng khung sau 26 mm. Cài chốt đỡ hai bên và khóa bằng hai vít phía sau.</p>
+  <p>Ở góc nắng 14° chính diện, vệt sáng giữa khe khép lại. Hạ khung, khe ngang mở về 45 mm. Để thay viên ngói giữa, mô hình minh họa việc khóa khung ở mốc thấp, tháo tấm chắn, chèn đỡ và gỡ hai nẹp bằng bốn đai ốc.</p>
+ </details>
+</dialog>
+<dialog id="qr" aria-labelledby="qr-title">
+ <div class="dialog-top"><h2 id="qr-title">Chia sẻ Vảy Nắng</h2><button data-close aria-label="Đóng mã QR" autofocus><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+ <img src="nang26/qr.png" width="900" height="900" alt="Quét mã QR để mở trang Vảy Nắng bằng điện thoại.">
+ <p>khoinekbay.github.io/vay-nang/</p>
+ <div class="share-actions"><button id="share" class="button primary"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-share"/></svg><span>Chép liên kết</span></button><a class="button" href="nang26/qr.png" download="QR-Vay-Nang.png"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-download"/></svg>Tải QR</a></div>
+ <span id="notice" role="status"></span>
+</dialog>
+</body>
+</html>
