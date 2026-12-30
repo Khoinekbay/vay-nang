@@ -108,6 +108,10 @@ $('move').onclick=()=>{
  }
  motion=requestAnimationFrame(go)
 }
+// On phones, keep the drag on the handle while allowing scrolling elsewhere.
+$('knob').addEventListener('touchstart',e=>{
+ if(e.touches.length===1 && e.cancelable)e.preventDefault();
+},{passive:false});
 let drag=false;
 function track(e){if(!drag)return;let v=new DOMPoint(e.clientX,e.clientY).matrixTransform($('diagram').getScreenCTM().inverse());let a=Math.atan2(Math.max(0,v.x-593),v.y-249)*180/Math.PI;state.theta=Math.round(a);draw()}
 $('knob').addEventListener('pointerdown',e=>{stop();drag=true;$('knob').setPointerCapture(e.pointerId);e.preventDefault()});
